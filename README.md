@@ -7,7 +7,6 @@ This repository demonstrates a Syncfusion Blazor WebAssembly (WASM) application 
 ## Key Features
 
 - Demonstrates a Syncfusion Blazor WebAssembly application configured for Cloudflare Pages hosting.
-- Includes a dedicated project folder named `Deploy Syncfusion Blazor WASM application to Cloudflare`.
 - Includes GitHub workflow configuration located under `.github/workflows`.
 - Provides a deployment-ready repository structure for publishing a Blazor WASM application.
 - Contains a Syncfusion Blazor application associated with a DataGrid hosting scenario as indicated by the repository name.
@@ -22,7 +21,7 @@ This repository demonstrates a Syncfusion Blazor WebAssembly (WASM) application 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file contained within the `Deploy Syncfusion Blazor WASM application to Cloudflare` project folder.
+2. Open `Cloudflare.sln` at the repository root.
 3. Restore all NuGet packages.
 4. Set the Blazor WebAssembly project as the startup project if required.
 6. Run the application using `Ctrl+F5`.
@@ -31,7 +30,7 @@ This repository demonstrates a Syncfusion Blazor WebAssembly (WASM) application 
 
 1. Open the repository in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `Deploy Syncfusion Blazor WASM application to Cloudflare` project directory.
+3. Navigate to the repository root.
 
 ```bash
 dotnet restore
@@ -42,11 +41,11 @@ dotnet run
 
 ## Project Structure
 
-- `Deploy Syncfusion Blazor WASM application to Cloudflare/` — contains the Blazor WebAssembly application configured for Cloudflare hosting.
+- `Cloudflare.csproj` and `Cloudflare.sln` (repository root) — contain the .NET 10 Blazor WebAssembly application configured for Cloudflare hosting.
 - `.github/workflows/` — contains GitHub Actions workflow definitions used for automated deployment and CI processes.
-- `Deploy Syncfusion Blazor WASM application to Cloudflare/Pages/*.razor` — hosts the Blazor page implementation used by the sample.
-- `Deploy Syncfusion Blazor WASM application to Cloudflare/wwwroot/` — contains static assets, styles, and deployment resources consumed by the application.
-- `Deploy Syncfusion Blazor WASM application to Cloudflare/.csproj` — defines the target framework, project configuration, and Syncfusion package references.
+- `Pages/Home.razor` — hosts the Blazor page implementation used by the sample.
+- `wwwroot/` — contains static assets, styles, and deployment resources consumed by the application.
+- `Cloudflare.csproj` — defines the target framework, project configuration, and Syncfusion package references.
 
 ## Support and Feedback
 
