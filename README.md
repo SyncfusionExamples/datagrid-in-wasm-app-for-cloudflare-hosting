@@ -13,39 +13,35 @@ This repository demonstrates a Syncfusion Blazor WebAssembly (WASM) application 
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open `Cloudflare.sln` at the repository root.
-3. Restore all NuGet packages.
-4. Set the Blazor WebAssembly project as the startup project if required.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`Cloudflare.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the repository root.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Cloudflare.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
-dotnet run
 ```
 
-4. Open the local application URL displayed by the application after startup.
+* Run the application:
 
-## Project Structure
-
-- `Cloudflare.csproj` and `Cloudflare.sln` (repository root) — contain the .NET 10 Blazor WebAssembly application configured for Cloudflare hosting.
-- `.github/workflows/` — contains GitHub Actions workflow definitions used for automated deployment and CI processes.
-- `Pages/Home.razor` — hosts the Blazor page implementation used by the sample.
-- `wwwroot/` — contains static assets, styles, and deployment resources consumed by the application.
-- `Cloudflare.csproj` — defines the target framework, project configuration, and Syncfusion package references.
+```bash
+dotnet run
+```
 
 ## Support and Feedback
 
